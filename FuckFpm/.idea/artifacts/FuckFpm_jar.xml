@@ -1,9 +1,0 @@
-<component name="ArtifactManager">
-  <artifact type="jar" name="FuckFpm:jar">
-    <output-path>$PROJECT_DIR$/out/artifacts/FuckFpm_jar</output-path>
-    <root id="archive" name="FpmExtensionAttack.jar">
-      <element id="module-output" name="FpmExtensionAttack" />
-      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/commons-cli/commons-cli/1.5.0/commons-cli-1.5.0.jar" path-in-jar="/" />
-    </root>
-  </artifact>
-</component>
